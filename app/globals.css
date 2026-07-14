@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+:root {
+  /* Cores Temáticas Acolhedoras e Profissionais */
+  --background: #fdfbf7; /* Off-white creme, calmante */
+  --foreground: #1e2821; /* Verde floresta escuro para melhor legibilidade e leveza em relação ao preto */
+  --card-bg: #ffffff;
+  --primary: #3b4e3d; /* Verde oliva/sálvia profissional */
+  --primary-hover: #2e3e30;
+  --secondary: #c67c63; /* Terracota para calor humano */
+  --secondary-hover: #b36b52;
+  --accent: #f5eee4; /* Areia suave */
+  --border: #e6dfd5;
+  --text-muted: #5e6b60;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card-bg: var(--card-bg);
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-secondary: var(--secondary);
+  --color-secondary-hover: var(--secondary-hover);
+  --color-accent: var(--accent);
+  --color-border: var(--border);
+  --color-text-muted: var(--text-muted);
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui;
+  --font-serif: var(--font-lora), ui-serif, Georgia, serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    /* Cores Temáticas de Modo Escuro Acolhedores */
+    --background: #0f1411; /* Verde floresta quase preto */
+    --foreground: #f2f5f3;
+    --card-bg: #161e1a;
+    --primary: #6c8b70; /* Verde sálvia mais claro */
+    --primary-hover: #809f84;
+    --secondary: #d38d77;
+    --secondary-hover: #e2a18c;
+    --accent: #1e2722;
+    --border: #2c3930;
+    --text-muted: #9ab0a0;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  min-height: 100vh;
+}
+
+/* Transições de suavização */
+.transition-all-custom {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
